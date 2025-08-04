@@ -1,0 +1,71 @@
+/* poema.css */
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #000ba1, #2c00a3);
+  font-family: 'Segoe UI', sans-serif;
+  color: #d6d5d5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.poema-container {
+  max-width: 700px;
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #fff6fa;
+}
+
+.artista-img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px rgba(28, 31, 177, 0.2);
+}
+
+.frase {
+  margin-bottom: 40px;
+}
+
+.cantante {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+blockquote {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #ffffff;
+  background-color: #161515;
+  padding: 15px;
+  border-left: 5px solid #111111;
+  border-radius: 5px;
+}
+
+.flecha {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  font-size: 2rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.flecha:hover {
+  transform: translateX(5px);
+}
